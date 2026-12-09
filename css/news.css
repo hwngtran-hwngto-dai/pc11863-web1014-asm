@@ -1,0 +1,268 @@
+/*
+Họ và tên: Tô Đại Hưng
+MSSV: PC11863
+Môn học: Xây dựng trang Web - WEB1014
+MEO TEA - Trang Tin tức (HTML/CSS thuần)
+*/
+
+.news-main {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 3.6rem 4rem;
+}
+
+.lead-article {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 3.2rem;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    margin-bottom: 4.4rem;
+}
+
+.lead-img {
+    width: 100%;
+    height: 100%;
+    min-height: 28rem;
+    object-fit: cover;
+    display: block;
+}
+
+.lead-body {
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+}
+
+.news-tag {
+    display: inline-block;
+    width: fit-content;
+    background-color: var(--color-green-primary);
+    color: var(--color-white);
+    font-size: 1.2rem;
+    font-weight: 700;
+    padding: 0.35rem 1rem;
+    border-radius: 4px;
+    margin-bottom: 1.2rem;
+}
+
+.lead-title {
+    margin: 0 0 1rem 0;
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: var(--color-green-dark);
+}
+
+.news-meta {
+    font-size: 1.3rem;
+    color: var(--color-text-muted);
+    margin-bottom: 1.4rem;
+}
+
+.lead-excerpt {
+    margin: 0 0 2rem 0;
+    font-size: 1.5rem;
+    line-height: 1.7;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.4rem;
+    margin-bottom: 4.4rem;
+}
+
+.news-card {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition-base);
+    min-width: 0;
+}
+
+.news-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--color-green-primary);
+}
+
+.news-card-img {
+    width: 100%;
+    height: 19rem;
+    object-fit: cover;
+    display: block;
+}
+
+.news-card-body {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.news-card-title {
+    margin: 0 0 0.8rem 0;
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--color-green-dark);
+}
+
+.news-card-desc {
+    margin: 0 0 1.6rem 0;
+    font-size: 1.4rem;
+    color: var(--color-text-muted);
+    flex: 1;
+}
+
+.news-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 1.3rem;
+    color: var(--color-text-muted);
+    border-top: 1px solid var(--color-border);
+    padding-top: 1.2rem;
+}
+
+.news-read-more {
+    color: var(--color-green-primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.news-read-more:hover {
+    text-decoration: underline;
+}
+
+.newsletter-box {
+    background-color: var(--color-green-dark);
+    color: var(--color-white);
+    border-radius: 12px;
+    padding: 3.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.4rem;
+    flex-wrap: wrap;
+}
+
+.newsletter-box>div {
+    min-width: 0;
+    flex: 1 1 32rem;
+}
+
+.newsletter-title {
+    margin: 0 0 0.6rem 0;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.newsletter-desc {
+    margin: 0;
+    font-size: 1.45rem;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.newsletter-form {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.newsletter-form label {
+    margin: 0;
+    padding: 0;
+    font-size: 1.45rem;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--color-white);
+    white-space: nowrap;
+}
+
+.newsletter-input {
+    padding: 1rem 1.6rem;
+    border-radius: 50px;
+    border: none;
+    min-width: 26rem;
+    max-width: 100%;
+    font-size: 1.45rem;
+    color: var(--color-green-dark);
+    background-color: var(--color-white);
+}
+
+@media screen and (max-width: 960px) {
+    .lead-article {
+        grid-template-columns: 1fr;
+    }
+
+    .news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .news-main {
+        padding: 2.8rem 1.8rem;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter-box {
+        padding: 2.4rem 1.8rem;
+        align-items: stretch;
+    }
+
+    .newsletter-form {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .newsletter-form label {
+        line-height: 1.4;
+    }
+
+    .newsletter-input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .newsletter-form .btn {
+        width: 100%;
+    }
+}
+
+.lead-media {
+    width: 100%;
+    height: 100%;
+    min-height: 32rem;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #111815;
+}
+
+.lead-video {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+@media (max-width: 767px) {
+    .lead-media {
+        min-height: 21rem;
+        aspect-ratio: 16 / 9;
+    }
+}

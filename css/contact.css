@@ -1,0 +1,195 @@
+/*
+Họ và tên: Tô Đại Hưng
+MSSV: PC11863
+Môn học: Xây dựng trang Web - WEB1014
+MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần)
+*/
+
+.contact-main {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 3.6rem 4rem;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.35fr;
+    gap: 3.2rem;
+    margin-bottom: 4.4rem;
+    align-items: start;
+}
+
+.contact-info-card,
+.contact-form-card {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 3rem;
+    min-width: 0;
+}
+
+.contact-info-card {
+    background-color: var(--color-green-dark);
+    color: var(--color-white);
+    border-color: var(--color-green-dark);
+}
+
+.contact-info-title {
+    margin: 0 0 1rem 0;
+    font-size: 2.2rem;
+    font-weight: 800;
+}
+
+.contact-info-lead {
+    margin: 0 0 2.4rem 0;
+    font-size: 1.45rem;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.info-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.info-list li {
+    padding: 1.4rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.info-list li:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.info-item-label {
+    display: block;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: rgba(255, 255, 255, 0.72);
+    margin-bottom: 0.4rem;
+}
+
+.info-item-value {
+    color: var(--color-white);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+a.info-item-value:hover {
+    text-decoration: underline;
+}
+
+.form-field {
+    margin-bottom: 1.6rem;
+    min-width: 0;
+}
+
+.form-label {
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--color-green-dark);
+    margin-bottom: 0.6rem;
+}
+
+.form-row-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.6rem;
+}
+
+.form-control {
+    width: 100%;
+    max-width: 100%;
+    padding: 1.1rem 1.4rem;
+    border: 1.5px solid #cfd6d3;
+    border-radius: 8px;
+    font-size: 1.45rem;
+    color: var(--color-green-dark);
+    background-color: var(--color-white);
+    transition: var(--transition-base);
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--color-green-primary);
+    box-shadow: 0 0 0 3px rgba(38, 87, 59, 0.14);
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    min-height: 4.4rem;
+    flex-wrap: wrap;
+}
+
+.radio-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 1.45rem;
+    cursor: pointer;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font-size: 1.35rem;
+    color: var(--color-text-muted);
+    margin-bottom: 2rem;
+    cursor: pointer;
+}
+
+.checkbox-row input {
+    margin-top: 0.35rem;
+    flex-shrink: 0;
+}
+
+.submit-full {
+    width: 100%;
+    min-height: 4.6rem;
+}
+
+.map-box {
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.map-iframe {
+    width: 100%;
+    height: 42rem;
+    border: 0;
+    display: block;
+}
+
+@media screen and (max-width: 960px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .contact-main {
+        padding: 2.8rem 1.8rem;
+    }
+
+    .contact-info-card,
+    .contact-form-card {
+        padding: 2rem 1.8rem;
+    }
+
+    .form-row-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .map-iframe {
+        height: 30rem;
+    }
+}

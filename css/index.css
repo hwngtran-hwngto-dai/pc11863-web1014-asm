@@ -1,0 +1,226 @@
+/*
+Họ và tên: Tô Đại Hưng
+MSSV: PC11863
+Môn học: Xây dựng trang Web - WEB1014
+MEO TEA - Trang chủ (HTML/CSS thuần)
+*/
+
+.main-container {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 4rem;
+}
+
+.promo-bar {
+    background-color: var(--color-green-dark);
+    color: var(--color-white);
+    padding: 1.6rem 2.8rem;
+    margin: 2.4rem 0 3.2rem;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.6rem;
+    flex-wrap: wrap;
+}
+
+.promo-text {
+    margin: 0;
+    font-size: 1.55rem;
+    font-weight: 500;
+}
+
+.feature-block {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 3.2rem;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.feature-block.bg-light {
+    background-color: var(--color-beige-light);
+}
+
+.feature-block.bg-green {
+    background-color: var(--color-green-primary);
+}
+
+.block-media {
+    width: 100%;
+    height: 100%;
+    min-height: 36rem;
+    overflow: hidden;
+}
+
+.block-img {
+    width: 100%;
+    height: 100%;
+    min-height: 36rem;
+    object-fit: cover;
+}
+
+.block-content {
+    padding: 4rem;
+    min-width: 0;
+}
+
+.block-title {
+    margin: 0 0 1.4rem 0;
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.block-text {
+    margin: 0 0 2.4rem 0;
+    font-size: 1.55rem;
+    line-height: 1.7;
+}
+
+.text-green {
+    color: var(--color-green-dark);
+}
+
+.text-white {
+    color: var(--color-white);
+}
+
+/* Giới thiệu */
+.section-about {
+    padding: 2.4rem 0 1.6rem;
+}
+
+.about-intro {
+    max-width: 82rem;
+    margin: 0 0 2.4rem 0;
+    font-size: 1.55rem;
+    color: var(--color-text-muted);
+}
+
+.about-lists-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.4rem;
+}
+
+.about-card {
+    background-color: var(--color-beige-light);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 2.4rem;
+    min-width: 0;
+}
+
+.about-subtitle {
+    margin: 0 0 1.2rem 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-green-dark);
+}
+
+.about-list {
+    margin: 0;
+    padding-left: 2rem;
+}
+
+.about-list li {
+    margin-bottom: 0.8rem;
+    font-size: 1.45rem;
+}
+
+/* Bảng giá có cuộn ngang an toàn trên mobile */
+.section-table {
+    padding: 3.2rem 0 1.6rem;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background-color: var(--color-white);
+}
+
+.menu-table {
+    width: 100%;
+    min-width: 56rem;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 1.45rem;
+}
+
+.menu-table caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 1.35rem;
+    color: var(--color-text-muted);
+    padding: 1.2rem 1.6rem;
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-beige-light);
+}
+
+.menu-table th,
+.menu-table td {
+    padding: 1.2rem 1.6rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.menu-table thead th {
+    background-color: var(--color-green-dark);
+    color: var(--color-white);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.menu-table tbody tr:nth-child(even) {
+    background-color: rgba(244, 242, 237, 0.55);
+}
+
+.menu-table tbody tr:hover {
+    background-color: rgba(38, 87, 59, 0.08);
+}
+
+@media screen and (max-width: 900px) {
+
+    .feature-block,
+    .about-lists-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-block.bg-green .block-media {
+        order: -1;
+    }
+
+    .block-content {
+        padding: 2.6rem 2.2rem;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .main-container {
+        padding: 0 1.8rem;
+    }
+
+    .promo-bar {
+        padding: 1.4rem 1.8rem;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .block-media,
+    .block-img {
+        min-height: 24rem;
+    }
+
+    .block-title {
+        font-size: 2.2rem;
+    }
+
+    .about-card {
+        padding: 1.8rem;
+    }
+}
