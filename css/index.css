@@ -223,4 +223,25 @@ MEO TEA - Trang chủ (HTML/CSS thuần)
     .about-card {
         padding: 1.8rem;
     }
+
+    .menu-table {
+        min-width: 52rem;
+        font-size: 1.35rem;
+    }
+
+    .menu-table caption {
+        white-space: normal;
+        font-size: 1.25rem;
+        padding: 1rem 1.2rem;
+    }
+
+    .menu-table th,
+    .menu-table td {
+        padding: 1rem 1.1rem;
+    }
+
+    .menu-table td:nth-child(3),
+    .menu-table th:nth-child(3) {
+        white-space: nowrap;
+    }
 }
