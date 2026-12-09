@@ -1,0 +1,327 @@
+/*
+Họ và tên: Tô Đại Hưng
+MSSV: PC11863
+Môn học: Xây dựng trang Web - WEB1014
+Tea Station - Navigation, Header, Features & About (HTML/CSS thuần)
+*/
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    background-color: #eee;
+    color: #3a3e3b;
+    padding: 8px 14px;
+    border-radius: 6px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+    transition: var(--mainTransition);
+}
+
+.menu-button:hover {
+    background-color: #beed8c;
+    color: #4b6630;
+}
+
+.close-icon {
+    display: none;
+}
+
+.nav {
+    min-height: 8vh;
+    background-color: #e5e5e5;
+    margin: 0;
+    padding: 8rem 2.5rem 3rem 2.5rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 270px;
+    max-width: 82%;
+    height: 100%;
+    overflow: auto;
+    display: none;
+    z-index: 999;
+    box-shadow: 3px 0 15px rgba(0, 0, 0, 0.22);
+}
+
+#menu-toggle:checked~.nav {
+    display: block;
+}
+
+#menu-toggle:checked+.menu-button .open-icon {
+    display: none;
+}
+
+#menu-toggle:checked+.menu-button .close-icon {
+    display: inline-block;
+}
+
+.nav_list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.nav_item {
+    margin-bottom: 1rem;
+}
+
+.nav_link:link,
+.nav_link:visited {
+    font-family: "Montserrat", "Segoe UI", Arial, sans-serif;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1rem;
+    color: #3a3e3b;
+    display: block;
+    padding: 0.6rem 1rem;
+    border-radius: 0 4px 4px 0;
+    transition: var(--mainTransition);
+}
+
+.nav_link:hover,
+.nav_link:focus {
+    background-color: #beed8c;
+    color: #4b6630;
+    padding-left: 1.5rem;
+    border-left: 0.35rem solid #678e3e;
+    transform: translateX(6%);
+}
+
+.nav_link:active {
+    transform: translateX(6%) scale(0.96);
+}
+
+.header {
+    position: relative;
+    background-image: url("../images/banner/Index_Specially.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+    padding: 2rem;
+}
+
+.header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.58);
+    z-index: 1;
+}
+
+.header>* {
+    position: relative;
+    z-index: 2;
+}
+
+.header .heading_first {
+    font-size: 3.8rem;
+    color: #beed8c;
+}
+
+.heading_first--animation {
+    animation: slideInRight 4s ease-in-out;
+}
+
+.heading_primary {
+    font-family: "Montserrat", "Segoe UI", Arial, sans-serif;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 5.8rem;
+    font-weight: 800;
+    line-height: 1.22;
+    letter-spacing: 0.25rem;
+    margin-top: 1.2rem;
+    margin-bottom: 3.6rem;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    animation: slideInLeft 4s ease-in-out;
+}
+
+.header_btn:link,
+.header_btn:visited {
+    font-size: 1.6rem;
+    padding: 1.8rem 3.2rem;
+    letter-spacing: 0.22rem;
+    animation: show 2s 0.8s linear;
+    animation-fill-mode: backwards;
+}
+
+@keyframes slideInLeft {
+    0% {
+        opacity: 0.1;
+        transform: translateX(-100%);
+    }
+
+    50% {
+        opacity: 0.7;
+        transform: translateX(20%);
+    }
+
+    75% {
+        opacity: 0.9;
+        transform: translateX(-8%);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    0% {
+        opacity: 0.1;
+        transform: translateX(100%);
+    }
+
+    50% {
+        opacity: 0.7;
+        transform: translateX(-20%);
+    }
+
+    75% {
+        opacity: 0.9;
+        transform: translateX(8%);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes show {
+    0% {
+        opacity: 0;
+        transform: scale(1.8);
+    }
+
+    25% {
+        transform: scale(1.3);
+    }
+
+    50% {
+        transform: scale(0.92);
+    }
+
+    75% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background-color: #cbd5e1;
+    border-bottom: 4px solid #698f3f;
+}
+
+.feature_item {
+    background-color: #f8fafc;
+    padding: 4rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+    transition: var(--mainTransition);
+}
+
+.feature_title {
+    font-family: "Montserrat", "Segoe UI", Arial, sans-serif;
+    text-transform: uppercase;
+    font-size: 1.55rem;
+    font-weight: 800;
+    letter-spacing: 0.08rem;
+    color: #698f3f;
+    transition: var(--mainTransition);
+    margin: 0;
+    line-height: 1.4;
+}
+
+.feature_text {
+    font-family: "Montserrat", "Segoe UI", Arial, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #3a3e3b;
+    margin: 0;
+    line-height: 1.7;
+    transition: var(--mainTransition);
+}
+
+.feature_item:hover {
+    background-color: #698f3f;
+}
+
+.feature_item:hover .feature_title {
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.feature_item:hover .feature_text {
+    color: #f1f5f8;
+}
+
+#about {
+    padding: 8rem 8%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5rem;
+    align-items: center;
+}
+
+.about_left {
+    border: 7px solid #698f3f;
+    border-radius: 22px;
+    background-color: #698f3f;
+    overflow: hidden;
+    width: 100%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+
+.about_img {
+    width: 100%;
+    transition: var(--mainTransition);
+}
+
+.about_left:hover .about_img {
+    opacity: 0.65;
+    transform: scale(1.15);
+}
+
+.about_right {
+    width: 100%;
+}
+
+.about_text {
+    font-size: 1.6rem;
+    line-height: 1.75;
+    margin-top: 0;
+    margin-bottom: 2rem;
+    color: #3a3e3b;
+}
+
+.about-btn {
+    margin-top: 1rem;
+}

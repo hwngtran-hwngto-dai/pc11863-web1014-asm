@@ -1,0 +1,463 @@
+/*
+Họ và tên: Tô Đại Hưng
+MSSV: PC11863
+Môn học: Xây dựng trang Web - WEB1014
+Tea Station - Products, Services, Slideshow, Utilities, Contact, Map & Footer (HTML/CSS thuần)
+*/
+
+/* SẢN PHẨM */
+#product {
+    background-color: #3a3e3b;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4rem;
+    padding: 7rem 8%;
+}
+
+.product_item {
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+    border-bottom: 5px solid #698f3f;
+    text-align: left;
+}
+
+.product_img-label {
+    display: block;
+    cursor: pointer;
+}
+
+.product_img {
+    width: 100%;
+    border-radius: 22px;
+    transition: var(--mainTransition);
+}
+
+.product_item:hover .product_img {
+    transform: translateY(-4px);
+    opacity: 0.9;
+}
+
+.products_text {
+    color: #e5e5e5;
+    font-size: 1.6rem;
+    line-height: 1.75;
+    margin-top: 0;
+    margin-bottom: 2.8rem;
+}
+
+.product-item_title {
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12rem;
+    margin: 2.2rem 0 1rem 0;
+}
+
+.product-item_price {
+    font-family: "Dancing Script", cursive;
+    font-size: 3.2rem;
+    color: #beed8c;
+    font-weight: 700;
+    margin: 0;
+}
+
+.product-item_price span {
+    margin-left: 0.4rem;
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+/* DỊCH VỤ */
+#services {
+    background-color: #e5e5e5;
+    padding: 7rem 8%;
+}
+
+.services_header {
+    text-align: center;
+    margin-bottom: 4.5rem;
+}
+
+.services_container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3.5rem;
+}
+
+.service_item {
+    background-color: #698f3f;
+    border: 3px solid #fff;
+    outline: 2px solid #698f3f;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.18);
+    display: grid;
+    grid-template-rows: auto 1fr;
+    transition: var(--mainTransition);
+}
+
+.service_item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.26);
+}
+
+.service_item img {
+    width: 100%;
+    height: auto;
+}
+
+.service_content {
+    background-color: #698f3f;
+    text-align: center;
+    padding: 3rem 2rem;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.service_content h4 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 2rem;
+    letter-spacing: 0.08rem;
+    line-height: 1.45;
+}
+
+.service_link-btn {
+    background-color: #fff;
+    color: #4b6630;
+    text-decoration: none;
+    padding: 1rem 2.4rem;
+    border-radius: 6px;
+    font-family: "Montserrat", "Segoe UI", Arial, sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.08rem;
+    display: inline-block;
+    transition: var(--mainTransition);
+}
+
+.service_link-btn:hover,
+.service_link-btn:focus {
+    background-color: #3a3e3b;
+    color: #fff;
+}
+
+/* SLIDESHOW HTML/CSS THUẦN */
+#slideshow {
+    padding: 7rem 8%;
+    background-color: #fff;
+}
+
+.slide-radio {
+    display: none;
+}
+
+.slideshow-container {
+    max-width: 900px;
+    position: relative;
+    margin: 0 auto;
+    border: 5px solid #698f3f;
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: #3a3e3b;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.mySlides {
+    display: none;
+    position: relative;
+    max-height: 48rem;
+    overflow: hidden;
+}
+
+.mySlides img {
+    width: 100%;
+    height: auto;
+}
+
+#slide-1:checked~.slideshow-container .slide-item--1,
+#slide-2:checked~.slideshow-container .slide-item--2,
+#slide-3:checked~.slideshow-container .slide-item--3 {
+    display: block;
+}
+
+.prev,
+.next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 14px 18px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 2.4rem;
+    transition: background-color 0.4s ease;
+    border-radius: 0 6px 6px 0;
+    background-color: rgba(0, 0, 0, 0.48);
+    user-select: none;
+    z-index: 2;
+}
+
+.next {
+    right: 0;
+    border-radius: 6px 0 0 6px;
+}
+
+.prev:hover,
+.next:hover {
+    background-color: rgba(105, 143, 63, 0.92);
+}
+
+.text {
+    color: #fff;
+    font-size: 1.7rem;
+    font-weight: 600;
+    padding: 14px 20px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.62);
+}
+
+.numbertext {
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    padding: 8px 14px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 0 0 8px 0;
+    background-color: rgba(0, 0, 0, 0.58);
+}
+
+.dot-container {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.dot {
+    cursor: pointer;
+    height: 14px;
+    width: 14px;
+    margin: 0 6px;
+    background-color: #cbd5e1;
+    border-radius: 50%;
+    display: inline-block;
+    transition: var(--mainTransition);
+}
+
+.dot:hover,
+#slide-1:checked~.dot-container .dot--1,
+#slide-2:checked~.dot-container .dot--2,
+#slide-3:checked~.dot-container .dot--3 {
+    background-color: #698f3f;
+    transform: scale(1.2);
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 0.9s;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* TIỆN ÍCH */
+#utilities {
+    padding: 7rem 8%;
+    background-color: #f4f7f5;
+}
+
+.utilities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3.5rem;
+}
+
+.utility-box {
+    background-color: #fff;
+    padding: 2.8rem;
+    border-radius: 12px;
+    border-top: 4px solid #698f3f;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.utility-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08rem;
+    color: #4b6630;
+    margin-top: 0;
+    margin-bottom: 1.8rem;
+}
+
+.video-wrap {
+    width: 100%;
+}
+
+.utility-video {
+    width: 100%;
+    height: 31.5rem;
+    border: none;
+    border-radius: 8px;
+    display: block;
+}
+
+.utility-links {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+/* LIÊN HỆ */
+.contact {
+    background-color: #f1f5f8;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    padding: 7rem 8%;
+    gap: 4rem;
+}
+
+.contact-info,
+.contact-form {
+    padding: 3.5rem;
+}
+
+.contact-info {
+    font-size: 1.6rem;
+}
+
+.contact-item .heading_first {
+    margin-bottom: 0.4rem;
+}
+
+.contact-text {
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 2.6rem;
+    font-weight: 700;
+    letter-spacing: 0.06rem;
+    line-height: 1.6;
+    color: #3a3e3b;
+}
+
+.contact-text--lowercase {
+    text-transform: lowercase;
+    letter-spacing: 0.02rem;
+}
+
+.contact-form {
+    background-color: #fff;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form .heading_first {
+    color: #698f3f;
+    font-size: 3.6rem;
+    margin-bottom: 2.2rem;
+}
+
+.form-group {
+    margin-bottom: 1.8rem;
+}
+
+.form-control {
+    width: 100%;
+    padding: 1.2rem 1.4rem;
+    margin-bottom: 1.4rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: "Montserrat", "Segoe UI", Arial, sans-serif;
+    font-size: 1.5rem;
+    color: #3a3e3b;
+    background-color: #fff;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #698f3f;
+}
+
+/* BẢN ĐỒ GOOGLE MAPS */
+#map {
+    padding: 7rem 8%;
+    background-color: #fff;
+}
+
+.map-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 4px solid #698f3f;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.map-frame {
+    width: 100%;
+    height: 40rem;
+    border: none;
+    display: block;
+}
+
+/* CHÂN TRANG */
+.footer {
+    background-color: #3a3e3b;
+    color: #e5e5e5;
+    padding: 4rem 8%;
+    text-align: center;
+}
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    gap: 2.4rem;
+    margin-bottom: 1.6rem;
+    flex-wrap: wrap;
+}
+
+.social-link {
+    color: #beed8c;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08rem;
+    transition: var(--mainTransition);
+}
+
+.social-link:hover,
+.social-link:focus {
+    color: #fff;
+}
+
+.footer-copy {
+    margin: 0;
+    font-size: 1.4rem;
+    line-height: 1.7;
+}
+
+.footer-brand {
+    color: #fff;
+    font-weight: 700;
+}

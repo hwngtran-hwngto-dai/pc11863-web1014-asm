@@ -1,0 +1,113 @@
+/*
+Họ và tên: Tô Đại Hưng
+MSSV: PC11863
+Môn học: Xây dựng trang Web - WEB1014
+Tea Station - Base, Typography, Button & Page Layout (HTML/CSS thuần)
+*/
+
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;500;600;700;800&display=swap");
+
+:root {
+    --mainTransition: all 0.3s linear;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: "Montserrat", "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    color: #3a3e3b;
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1.65;
+    background-color: #fff;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.heading_first {
+    font-family: "Dancing Script", cursive;
+    font-size: 3.4rem;
+    font-weight: 700;
+    color: #698f3f;
+    letter-spacing: 0.05rem;
+    margin-top: 0;
+    margin-bottom: 0.6rem;
+}
+
+.heading_second {
+    font-size: 3.2rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #3a3e3b;
+    letter-spacing: 0.1rem;
+    margin-top: 0;
+    margin-bottom: 1.4rem;
+}
+
+.heading-second--white {
+    color: #fff;
+}
+
+.btn,
+.btn:link,
+.btn:visited {
+    font-family: "Montserrat", "Segoe UI", Arial, sans-serif;
+    color: #fff;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.14rem;
+    background-color: #698f3f;
+    outline: 3px solid #698f3f;
+    outline-offset: 4px;
+    padding: 1.1rem 2rem;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    transition: var(--mainTransition);
+}
+
+.btn:hover,
+.btn:focus {
+    background-color: #4b6630;
+    outline-color: #4b6630;
+    outline-width: 5px;
+    color: #beed8c;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.page-layout {
+    display: grid;
+    grid-template-columns: [full-start] 1fr [full-end];
+    grid-template-rows: auto;
+}
+
+.section-header,
+.section-features,
+.section-about,
+.section-product,
+.section-services,
+.section-slideshow,
+.section-utilities,
+.section-contact,
+.section-map,
+.section-footer {
+    grid-column: full-start / full-end;
+}

@@ -1,0 +1,95 @@
+/*
+Họ và tên: Tô Đại Hưng
+MSSV: PC11863
+Môn học: Xây dựng trang Web - WEB1014
+Tea Station - Lightbox (:checked) & Responsive Media Queries (HTML/CSS thuần)
+*/
+
+.lb-radio {
+    display: none;
+}
+
+.lightbox-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background-color: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+#lb-prod-1:checked~.lightbox-modal--1,
+#lb-prod-2:checked~.lightbox-modal--2 {
+    display: flex;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 32px;
+    color: #fff;
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.lightbox-box {
+    max-width: 720px;
+    width: 100%;
+    text-align: center;
+}
+
+.lightbox-box img {
+    width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.lightbox-caption {
+    color: #beed8c;
+    font-size: 1.7rem;
+    font-weight: 600;
+    margin-top: 1.2rem;
+}
+
+@media (max-width: 900px) {
+    #features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #about,
+    #product,
+    .services_container,
+    .utilities-grid,
+    .contact {
+        grid-template-columns: 1fr;
+    }
+
+    .heading_primary {
+        font-size: 4rem;
+    }
+}
+
+@media (max-width: 600px) {
+    #features {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 2.2rem;
+    }
+
+    .utility-video {
+        height: 24rem;
+    }
+
+    .map-frame {
+        height: 30rem;
+    }
+}
