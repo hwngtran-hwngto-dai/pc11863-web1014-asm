@@ -1,0 +1,237 @@
+<!--
+Họ và tên: Tô Đại Hưng
+MSSV: PC11863
+Môn học: Xây dựng trang Web - WEB1014
+MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần, không JS)
+-->
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Liên hệ, đặt món và bản đồ cửa hàng MEO TEA tại Thốt Nốt, Cần Thơ.">
+    <title>Liên hệ - MEO TEA | Đặt Món &amp; Bản Đồ</title>
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/contact.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="header-left">
+                <div class="header-logo">
+                    <a href="index.html" aria-label="Trang chủ MEO TEA">
+                        <span class="logo-badge">
+                            <img src="../picture/logo.svg" alt="Biểu trưng MEO TEA" class="logo-img">
+                        </span>
+                    </a>
+                </div>
+
+                <nav class="nav" aria-label="Điều hướng chính">
+                    <ul class="nav_list">
+                        <li class="nav_item"><a href="index.html" class="nav_link">Trang chủ</a></li>
+                        <li class="nav_item"><a href="menu.html" class="nav_link">Menu</a></li>
+                        <li class="nav_item"><a href="news.html" class="nav_link">Tin tức</a></li>
+                        <li class="nav_item"><a href="contact.html" class="nav_link is-active">Liên hệ</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="header-actions">
+                <a href="#map-section" class="action-link">
+                    <svg class="pin-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path
+                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z" />
+                    </svg>
+                    <span>Tìm cửa hàng</span>
+                </a>
+                <a href="#order-form" class="btn btn-outline-dark">Đặt món</a>
+                <a href="menu.html" class="btn btn-dark">Xem Menu</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <div class="page-banner-inner">
+            <div class="breadcrumb"><a href="index.html">Trang chủ</a> / Liên hệ</div>
+            <h1 class="page-banner-title">Liên Hệ &amp; Đặt Món MEO TEA</h1>
+            <p class="page-banner-desc">
+                Gửi thông tin đặt món nhanh, góp ý dịch vụ hoặc xem vị trí cửa hàng trên bản đồ.
+            </p>
+        </div>
+    </div>
+
+    <main class="contact-main">
+        <section class="contact-grid" aria-label="Thông tin liên hệ và biểu mẫu">
+            <div class="contact-info-card">
+                <h2 class="contact-info-title">Thông Tin Cửa Hàng</h2>
+                <p class="contact-info-lead">
+                    MEO TEA luôn sẵn sàng hỗ trợ đặt thức uống, tư vấn hương vị và tiếp nhận phản hồi từ khách hàng.
+                </p>
+
+                <ul class="info-list">
+                    <li>
+                        <span class="info-item-label">Địa chỉ</span>
+                        <span class="info-item-value">19 Lê Thị Tạo, Thốt Nốt - Cần Thơ</span>
+                    </li>
+                    <li>
+                        <span class="info-item-label">Email</span>
+                        <a href="mailto:itsforwork.hwngtran@gmail.com"
+                            class="info-item-value">itsforwork.hwngtran@gmail.com</a>
+                    </li>
+                    <li>
+                        <span class="info-item-label">Điện thoại</span>
+                        <a href="tel:0939621858" class="info-item-value">0939 621 858</a>
+                    </li>
+                    <li>
+                        <span class="info-item-label">Giờ mở cửa</span>
+                        <span class="info-item-value">Mỗi ngày: 07:00 - 22:00</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div id="order-form" class="contact-form-card">
+                <h2 class="section-heading">Biểu Mẫu Đặt Món &amp; Liên Hệ</h2>
+                <form action="#" method="post">
+                    <fieldset class="form-field" style="border: 0; padding: 0; margin: 0;">
+                        <legend class="form-label">Thông tin người đặt</legend>
+                        <div class="form-row-2">
+                            <div class="form-field">
+                                <label for="fullname" class="form-label">Họ và tên *</label>
+                                <input type="text" id="fullname" name="fullname" placeholder="Ví dụ: Nguyễn Văn An"
+                                    class="form-control" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="phone" class="form-label">Số điện thoại *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Ví dụ: 0912345678"
+                                    pattern="0[0-9]{9}" title="Số điện thoại gồm 10 chữ số, bắt đầu bằng số 0"
+                                    class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-field">
+                                <label for="drink" class="form-label">Chọn món *</label>
+                                <select id="drink" name="drink" class="form-control" required>
+                                    <option value="">-- Chọn thức uống --</option>
+                                    <optgroup label="Trà sữa">
+                                        <option value="ts-truyen-thong">Trà Sữa Truyền Thống</option>
+                                        <option value="ts-matcha">Trà Sữa Matcha</option>
+                                        <option value="ts-khoai-mon">Trà Sữa Khoai Môn</option>
+                                        <option value="ts-kem-trung">Trà Sữa Kem Trứng</option>
+                                    </optgroup>
+                                    <optgroup label="Cà phê">
+                                        <option value="cf-muoi">Cà Phê Muối</option>
+                                        <option value="cf-bac-xiu">Cà Phê Bạc Xỉu</option>
+                                        <option value="cf-caramel-muoi">Cà Phê Sữa Tươi Caramel Muối</option>
+                                        <option value="cf-latte-viet-quat">Cà Phê Latte Việt Quất</option>
+                                    </optgroup>
+                                    <optgroup label="Sinh tố">
+                                        <option value="st-mang-cau">Sinh Tố Mãng Cầu</option>
+                                        <option value="st-dau">Sinh Tố Dâu</option>
+                                        <option value="st-bo">Sinh Tố Bơ</option>
+                                        <option value="st-da-xay-matcha">Đá Xay Matcha</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <span class="form-label">Kích cỡ</span>
+                                <div class="radio-group">
+                                    <label for="size-m">
+                                        <input type="radio" id="size-m" name="size" value="M" checked> Cỡ M
+                                    </label>
+                                    <label for="size-l">
+                                        <input type="radio" id="size-l" name="size" value="L"> Cỡ L
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="note" class="form-label">Ghi chú (Độ ngọt, lượng đá, địa chỉ)</label>
+                            <textarea id="note" name="note" rows="4"
+                                placeholder="Ví dụ: 50% đường, ít đá, giao tại phường Thốt Nốt..."
+                                class="form-control"></textarea>
+                        </div>
+
+                        <label for="agree-policy" class="checkbox-row">
+                            <input type="checkbox" id="agree-policy" name="agree_policy" required>
+                            <span>Tôi xác nhận thông tin liên hệ để MEO TEA phản hồi đơn đặt hàng.</span>
+                        </label>
+
+                        <button type="submit" class="btn btn-primary-green submit-full">Gửi yêu cầu đặt món</button>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+
+        <section id="map-section" aria-labelledby="heading-map">
+            <h2 id="heading-map" class="section-heading">Bản Đồ Cửa Hàng MEO TEA</h2>
+            <div class="map-box">
+                <iframe class="map-iframe"
+                    src="https://maps.google.com/maps?q=Thot+Not,+Can+Tho,+Vietnam&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                    title="Bản đồ vị trí cửa hàng MEO TEA tại Thốt Nốt, Cần Thơ" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-links">
+                <div>
+                    <h3 class="footer-title">Về MEO TEA</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html#about">Câu chuyện MEO TEA</a></li>
+                        <li><a href="menu.html">Thực đơn 3 nhóm món</a></li>
+                        <li><a href="news.html">Tin tức &amp; Ưu đãi</a></li>
+                        <li><a href="contact.html">Liên hệ cửa hàng</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Nhóm Thức Uống</h3>
+                    <ul class="footer-list">
+                        <li><a href="menu.html#tra-sua">Trà sữa (4 món)</a></li>
+                        <li><a href="menu.html#ca-phe">Cà phê (4 món)</a></li>
+                        <li><a href="menu.html#sinh-to">Sinh tố (4 món)</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Kết Nối</h3>
+                    <ul class="footer-list">
+                        <li><a href="news.html#newsletter">Nhận bản tin ưu đãi</a></li>
+                        <li><a href="#map-section">Bản đồ chỉ đường</a></li>
+                        <li><a href="mailto:itsforwork.hwngtran@gmail.com">Email hỗ trợ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Đặt Hàng</h3>
+                    <ul class="footer-list">
+                        <li><a href="#order-form">Đặt món trực tuyến</a></li>
+                        <li><a href="index.html#price-table">Bảng giá tham khảo</a></li>
+                        <li><a href="tel:0939621858">Hotline: 0939 621 858</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <ul class="policy-list">
+                <li><a href="contact.html">Chính sách bảo mật</a></li>
+                <li><a href="contact.html">Điều khoản sử dụng</a></li>
+                <li><a href="contact.html">Tùy chọn Cookie</a></li>
+            </ul>
+
+            <p class="copyright">
+                &copy; 2026 <span class="highlight">MEO TEA Thốt Nốt</span>.
+                Designed &amp; developed by <span class="highlight">TO DAI HUNG - PC11863</span>. All rights reserved.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>

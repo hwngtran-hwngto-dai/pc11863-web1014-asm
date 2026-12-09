@@ -1,0 +1,318 @@
+<!--
+Họ và tên: Tô Đại Hưng
+MSSV: PC11863
+Môn học: Xây dựng trang Web - WEB1014
+MEO TEA - Trang chủ (HTML/CSS thuần, không JS)
+-->
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MEO TEA - Hệ thống trà sữa, cà phê, sinh tố thủ công và quà tặng mùa lễ hội.">
+    <title>MEO TEA - Trang Chủ | Thức Uống Thủ Công</title>
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="header-left">
+                <div class="header-logo">
+                    <a href="index.html" aria-label="Trang chủ MEO TEA">
+                        <span class="logo-badge">
+                            <img src="../picture/logo.svg" alt="Biểu trưng MEO TEA" class="logo-img">
+                        </span>
+                    </a>
+                </div>
+
+                <nav class="nav" aria-label="Điều hướng chính">
+                    <ul class="nav_list">
+                        <li class="nav_item"><a href="index.html" class="nav_link is-active">Trang chủ</a></li>
+                        <li class="nav_item"><a href="menu.html" class="nav_link">Menu</a></li>
+                        <li class="nav_item"><a href="news.html" class="nav_link">Tin tức</a></li>
+                        <li class="nav_item"><a href="contact.html" class="nav_link">Liên hệ</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="header-actions">
+                <a href="contact.html#map-section" class="action-link">
+                    <svg class="pin-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path
+                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z" />
+                    </svg>
+                    <span>Tìm cửa hàng</span>
+                </a>
+                <a href="contact.html#order-form" class="btn btn-outline-dark">Đặt món</a>
+                <a href="menu.html" class="btn btn-dark">Xem Menu</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="main-container">
+        <section class="promo-bar" aria-label="Thông báo đặt món">
+            <p class="promo-text">Một ngày tuyệt vời để thưởng thức trà tại <strong>MEO TEA</strong></p>
+            <a href="contact.html#order-form" class="btn btn-outline-light">Bắt đầu đặt món</a>
+        </section>
+
+        <section class="feature-block bg-light">
+            <div class="block-media">
+                <img src="../picture/banner-holiday.png" alt="Thức uống mùa lễ hội MEO TEA" class="block-img">
+            </div>
+            <div class="block-content">
+                <h1 class="block-title text-green">Hương vị mùa lễ hội đã trở lại!</h1>
+                <p class="block-text text-green">
+                    Khám phá bộ sưu tập <strong>Trà sữa</strong>, <strong>Cà phê</strong> và <strong>Sinh tố</strong>
+                    pha chế thủ công mỗi ngày tại MEO TEA.
+                </p>
+                <a href="menu.html" class="btn btn-outline-green">Khám phá thực đơn</a>
+            </div>
+        </section>
+
+        <section class="feature-block bg-green">
+            <div class="block-content">
+                <h2 class="block-title text-white">Khay Bánh Nam Việt Quất</h2>
+                <p class="block-text text-white">
+                    Chia sẻ niềm vui cùng bạn bè với khay bánh bông lan bơ mềm mịn, phủ lớp kem phô mai vị cam thanh
+                    mát và nam việt quất.
+                </p>
+                <a href="menu.html#sinh-to" class="btn btn-outline-light">Xem món nổi bật</a>
+            </div>
+            <div class="block-media">
+                <img src="../picture/tray-blueberry.png" alt="Khay Bánh Nam Việt Quất MEO TEA" class="block-img">
+            </div>
+        </section>
+
+        <section class="feature-block bg-green">
+            <div class="block-media">
+                <img src="../picture/melody-2026.png" alt="Tuyển tập nhạc MEO TEA Mùa Lễ Hội 2026" class="block-img">
+            </div>
+            <div class="block-content">
+                <h2 class="block-title text-white">Giai điệu ấm áp mùa lễ hội</h2>
+                <p class="block-text text-white">
+                    Cập nhật bản tin mùa lễ hội, sự kiện thưởng trà và ưu đãi thành viên mới nhất tại trang Tin tức.
+                </p>
+                <a href="news.html" class="btn btn-outline-light">Đọc tin tức</a>
+            </div>
+        </section>
+
+        <section class="feature-block bg-green">
+            <div class="block-content">
+                <h2 class="block-title text-white">Gửi trao lời cảm ơn ngọt ngào</h2>
+                <p class="block-text text-white">
+                    Dành tặng bạn bè và người thân những thức uống mát lành và lời nhắn yêu thương dịp cuối năm.
+                </p>
+                <a href="contact.html#order-form" class="btn btn-outline-light">Đặt quà tặng ngay</a>
+            </div>
+            <div class="block-media">
+                <img src="../picture/gift-card.png" alt="Quà tặng MEO TEA" class="block-img">
+            </div>
+        </section>
+
+        <section class="feature-block bg-green">
+            <div class="block-media">
+                <img src="../picture/shop-merch.png" alt="Phụ kiện và không gian MEO TEA" class="block-img">
+            </div>
+            <div class="block-content">
+                <h2 class="block-title text-white">Ghé thăm cửa hàng MEO TEA</h2>
+                <p class="block-text text-white">
+                    Xem địa chỉ cửa hàng tại Thốt Nốt - Cần Thơ, bản đồ chỉ đường và gửi yêu cầu đặt bàn hoặc đặt món.
+                </p>
+                <a href="contact.html" class="btn btn-outline-light">Liên hệ &amp; Bản đồ</a>
+            </div>
+        </section>
+
+        <section id="about" class="section-about" aria-labelledby="heading-about">
+            <h2 id="heading-about" class="section-heading">Về MEO TEA</h2>
+            <p class="about-intro">
+                MEO TEA bắt đầu từ một quán trà nhỏ với niềm đam mê dành cho thức uống thủ công. Mỗi ly Trà sữa, Cà phê
+                và Sinh tố đều được chuẩn bị từ nguyên liệu tuyển chọn và phục vụ tận tâm.
+            </p>
+
+            <div class="about-lists-grid">
+                <div class="about-card">
+                    <h3 class="about-subtitle">Vì sao chọn MEO TEA?</h3>
+                    <ul class="about-list">
+                        <li>Nguyên liệu trà, cà phê và trái cây tươi chọn lọc.</li>
+                        <li>Pha chế thủ công, cân bằng hương vị đậm đà.</li>
+                        <li>Danh mục món rõ ràng với 3 nhóm: Trà sữa, Cà phê, Sinh tố.</li>
+                    </ul>
+                </div>
+
+                <div class="about-card">
+                    <h3 class="about-subtitle">Quy trình đặt món nhanh</h3>
+                    <ol class="about-list">
+                        <li>Xem thực đơn và bảng giá tại trang Menu.</li>
+                        <li>Điền thông tin đặt món tại trang Liên hệ.</li>
+                        <li>Xác nhận đơn và thưởng thức tại quán hoặc giao tận nơi.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="price-table" class="section-table" aria-labelledby="heading-price">
+            <h2 id="heading-price" class="section-heading">Bảng Giá Tham Khảo Nhanh</h2>
+            <div class="table-responsive">
+                <table class="menu-table">
+                    <caption>Danh sách 12 món tiêu biểu MEO TEA (Trà sữa, Cà phê, Sinh tố)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">STT</th>
+                            <th scope="col">Tên món</th>
+                            <th scope="col">Nhóm</th>
+                            <th scope="col">Cỡ M</th>
+                            <th scope="col">Cỡ L</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Trà Sữa Truyền Thống</td>
+                            <td>Trà sữa</td>
+                            <td>32.000 đ</td>
+                            <td>39.000 đ</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Trà Sữa Matcha</td>
+                            <td>Trà sữa</td>
+                            <td>36.000 đ</td>
+                            <td>43.000 đ</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Trà Sữa Khoai Môn</td>
+                            <td>Trà sữa</td>
+                            <td>35.000 đ</td>
+                            <td>42.000 đ</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Trà Sữa Kem Trứng</td>
+                            <td>Trà sữa</td>
+                            <td>38.000 đ</td>
+                            <td>45.000 đ</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Cà Phê Muối</td>
+                            <td>Cà phê</td>
+                            <td>29.000 đ</td>
+                            <td>35.000 đ</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Cà Phê Bạc Xỉu</td>
+                            <td>Cà phê</td>
+                            <td>28.000 đ</td>
+                            <td>34.000 đ</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Cà Phê Sữa Tươi Caramel Muối</td>
+                            <td>Cà phê</td>
+                            <td>35.000 đ</td>
+                            <td>42.000 đ</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Cà Phê Latte Việt Quất</td>
+                            <td>Cà phê</td>
+                            <td>37.000 đ</td>
+                            <td>44.000 đ</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Sinh Tố Mãng Cầu</td>
+                            <td>Sinh tố</td>
+                            <td>36.000 đ</td>
+                            <td>43.000 đ</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Sinh Tố Dâu</td>
+                            <td>Sinh tố</td>
+                            <td>36.000 đ</td>
+                            <td>43.000 đ</td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>Sinh Tố Bơ</td>
+                            <td>Sinh tố</td>
+                            <td>38.000 đ</td>
+                            <td>45.000 đ</td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>Đá Xay Matcha</td>
+                            <td>Sinh tố</td>
+                            <td>42.000 đ</td>
+                            <td>49.000 đ</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer">
+        <div class="footer-inner">
+            <div class="footer-links">
+                <div>
+                    <h3 class="footer-title">Về MEO TEA</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html#about">Câu chuyện MEO TEA</a></li>
+                        <li><a href="menu.html">Thực đơn 3 nhóm món</a></li>
+                        <li><a href="news.html">Tin tức &amp; Ưu đãi</a></li>
+                        <li><a href="contact.html">Liên hệ cửa hàng</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Nhóm Thức Uống</h3>
+                    <ul class="footer-list">
+                        <li><a href="menu.html#tra-sua">Trà sữa (4 món)</a></li>
+                        <li><a href="menu.html#ca-phe">Cà phê (4 món)</a></li>
+                        <li><a href="menu.html#sinh-to">Sinh tố (4 món)</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Kết Nối</h3>
+                    <ul class="footer-list">
+                        <li><a href="news.html#newsletter">Nhận bản tin ưu đãi</a></li>
+                        <li><a href="contact.html#map-section">Bản đồ chỉ đường</a></li>
+                        <li><a href="mailto:itsforwork.hwngtran@gmail.com">Email hỗ trợ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Đặt Hàng</h3>
+                    <ul class="footer-list">
+                        <li><a href="contact.html#order-form">Đặt món trực tuyến</a></li>
+                        <li><a href="index.html#price-table">Bảng giá tham khảo</a></li>
+                        <li><a href="tel:0939621858">Hotline: 0939 621 858</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <ul class="policy-list">
+                <li><a href="contact.html">Chính sách bảo mật</a></li>
+                <li><a href="contact.html">Điều khoản sử dụng</a></li>
+                <li><a href="contact.html">Tùy chọn Cookie</a></li>
+            </ul>
+
+            <p class="copyright">
+                &copy; 2026 <span class="highlight">MEO TEA Thốt Nốt</span>.
+                Designed &amp; developed by <span class="highlight">TO DAI HUNG - PC11863</span>. All rights reserved.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>

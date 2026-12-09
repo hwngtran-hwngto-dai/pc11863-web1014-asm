@@ -1,0 +1,368 @@
+<!--
+Họ và tên: Tô Đại Hưng
+MSSV: PC11863
+Môn học: Xây dựng trang Web - WEB1014
+MEO TEA - Trang Menu (HTML/CSS thuần, không JS)
+-->
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Menu MEO TEA gồm Trà sữa, Cà phê và Sinh tố thủ công.">
+    <title>Menu - MEO TEA | Trà Sữa, Cà Phê &amp; Sinh Tố</title>
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/menu.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="header-left">
+                <div class="header-logo">
+                    <a href="index.html" aria-label="Trang chủ MEO TEA">
+                        <span class="logo-badge">
+                            <img src="../picture/logo.svg" alt="Biểu trưng MEO TEA" class="logo-img">
+                        </span>
+                    </a>
+                </div>
+
+                <nav class="nav" aria-label="Điều hướng chính">
+                    <ul class="nav_list">
+                        <li class="nav_item"><a href="index.html" class="nav_link">Trang chủ</a></li>
+                        <li class="nav_item"><a href="menu.html" class="nav_link is-active">Menu</a></li>
+                        <li class="nav_item"><a href="news.html" class="nav_link">Tin tức</a></li>
+                        <li class="nav_item"><a href="contact.html" class="nav_link">Liên hệ</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="header-actions">
+                <a href="contact.html#map-section" class="action-link">
+                    <svg class="pin-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path
+                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z" />
+                    </svg>
+                    <span>Tìm cửa hàng</span>
+                </a>
+                <a href="contact.html#order-form" class="btn btn-outline-dark">Đặt món</a>
+                <a href="#tra-sua" class="btn btn-dark">Danh sách món</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <div class="page-banner-inner">
+            <div class="breadcrumb"><a href="index.html">Trang chủ</a> / Menu</div>
+            <h1 class="page-banner-title">Thực Đơn MEO TEA</h1>
+            <p class="page-banner-desc">
+                Tuyển chọn 12 món đặc trưng chia thành 3 nhóm: Trà sữa, Cà phê và Sinh tố.
+            </p>
+        </div>
+    </div>
+
+    <main class="menu-main">
+        <section class="menu-slideshow" aria-label="Bộ sưu tập hình ảnh thực đơn MEO TEA">
+            <div class="slides-track">
+                <div class="slide-item">
+                    <img src="../picture/slide-wide-1.png" alt="Không gian và thức uống MEO TEA" class="slide-img">
+                </div>
+                <div class="slide-item">
+                    <img src="../picture/slide-wide-2.png" alt="Bộ sưu tập trà sữa, cà phê và sinh tố MEO TEA"
+                        class="slide-img">
+                </div>
+                <div class="slide-item">
+                    <img src="../picture/slide-wide-3.png" alt="Góc thưởng thức MEO TEA ngày nắng" class="slide-img">
+                </div>
+            </div>
+        </section>
+        <section class="featured-spotlight" aria-label="Combo thức uống nổi bật">
+            <div>
+                <span class="spotlight-badge">Nổi bật mùa lễ hội</span>
+                <h2 class="spotlight-title">Bộ Sưu Tập Thức Uống Thủ Công MEO TEA</h2>
+                <p class="spotlight-desc">
+                    Mỗi thức uống đều được pha chế tươi mới theo từng đơn, cân chỉnh độ ngọt và đá phù hợp khẩu vị.
+                </p>
+                <ul class="spotlight-perks">
+                    <li>Nhóm Trà sữa: đậm vị trà nền, béo mịn dễ uống.</li>
+                    <li>Nhóm Cà phê: hương rang xay hài hòa sữa tươi hoặc kem muối.</li>
+                    <li>Nhóm Sinh tố: nguyên liệu tươi mát, giải nhiệt sảng khoái.</li>
+                </ul>
+                <a href="contact.html#order-form" class="btn btn-primary-green">Đặt món ngay</a>
+            </div>
+            <div class="spotlight-media">
+                <img src="../picture/menu-featured.png" alt="Thức uống nổi bật tại MEO TEA" class="spotlight-img">
+            </div>
+        </section>
+
+        <!-- 1. TRÀ SỮA (4 món) -->
+        <section id="tra-sua" class="menu-category" aria-labelledby="heading-trasua">
+            <h2 id="heading-trasua" class="section-heading">Trà sữa</h2>
+            <div class="drink-grid">
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/ts-truyen-thong.png" alt="Trà Sữa Truyền Thống" class="drink-thumb">
+                        <span class="drink-tag">Bán chạy</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Trà Sữa Truyền Thống</h3>
+                        <p class="drink-meta">Hương trà thanh dịu hòa quyện vị béo nhẹ đặc trưng.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">32.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/ts-matcha.png" alt="Trà Sữa Matcha" class="drink-thumb">
+                        <span class="drink-tag">Mới</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Trà Sữa Matcha</h3>
+                        <p class="drink-meta">Vị matcha thơm nhẹ kết hợp sữa béo mịn màng.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">36.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/ts-khoai-mon.png" alt="Trà Sữa Khoai Môn" class="drink-thumb">
+                        <span class="drink-tag">Đặc trưng</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Trà Sữa Khoai Môn</h3>
+                        <p class="drink-meta">Hương khoai môn bùi thơm hòa quyện sữa tươi mát lành.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">35.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/ts-kem-trung.png" alt="Trà Sữa Kem Trứng" class="drink-thumb">
+                        <span class="drink-tag">Ưa thích</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Trà Sữa Kem Trứng</h3>
+                        <p class="drink-meta">Lớp kem trứng sánh mịn béo ngậy phủ trên nền trà sữa.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">38.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 2. CÀ PHÊ (4 món) -->
+        <section id="ca-phe" class="menu-category" aria-labelledby="heading-caphe">
+            <h2 id="heading-caphe" class="section-heading">Cà phê</h2>
+            <div class="drink-grid">
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/cf-muoi.png" alt="Cà Phê Muối" class="drink-thumb">
+                        <span class="drink-tag">Bán chạy</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Cà Phê Muối</h3>
+                        <p class="drink-meta">Cà phê đậm đà kết hợp lớp kem muối mặn ngọt hài hòa.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">29.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/cf-bac-xiu.png" alt="Cà Phê Bạc Xỉu" class="drink-thumb">
+                        <span class="drink-tag">Cổ điển</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Cà Phê Bạc Xỉu</h3>
+                        <p class="drink-meta">Nhiều sữa béo dịu, thoảng hương cà phê nhẹ nhàng.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">28.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/cf-caramel-muoi.png" alt="Cà Phê Sữa Tươi Caramel Muối"
+                            class="drink-thumb">
+                        <span class="drink-tag">Mới</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Cà Phê Sữa Tươi Caramel Muối</h3>
+                        <p class="drink-meta">Sữa tươi mát lạnh hòa quyện cà phê và sốt caramel muối.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">35.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/cf-latte-viet-quat.png" alt="Cà Phê Latte Việt Quất" class="drink-thumb">
+                        <span class="drink-tag">Sáng tạo</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Cà Phê Latte Việt Quất</h3>
+                        <p class="drink-meta">Vị chua ngọt thanh của việt quất kết hợp latte mịn.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">37.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. SINH TỐ (4 món) -->
+        <section id="sinh-to" class="menu-category" aria-labelledby="heading-sinhto">
+            <h2 id="heading-sinhto" class="section-heading">Sinh tố</h2>
+            <div class="drink-grid">
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/st-mang-cau.png" alt="Sinh Tố Mãng Cầu" class="drink-thumb">
+                        <span class="drink-tag">Tươi mát</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Sinh Tố Mãng Cầu</h3>
+                        <p class="drink-meta">Mãng cầu xay mịn chua ngọt thanh mát giải nhiệt.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">36.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/st-dau.png" alt="Sinh Tố Dâu" class="drink-thumb">
+                        <span class="drink-tag">Trái cây</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Sinh Tố Dâu</h3>
+                        <p class="drink-meta">Dâu tươi xay sánh mịn, màu hồng tự nhiên hấp dẫn.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">36.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/st-bo.png" alt="Sinh Tố Bơ" class="drink-thumb">
+                        <span class="drink-tag">Béo ngậy</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Sinh Tố Bơ</h3>
+                        <p class="drink-meta">Bơ sáp dẻo mịn hòa quyện sữa đặc thơm béo.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">38.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+
+                <article class="drink-card">
+                    <div class="drink-thumb-wrap">
+                        <img src="../picture/st-da-xay-matcha.png" alt="Đá Xay Matcha" class="drink-thumb">
+                        <span class="drink-tag">Đặc biệt</span>
+                    </div>
+                    <div class="drink-body">
+                        <h3 class="drink-name">Đá Xay Matcha</h3>
+                        <p class="drink-meta">Matcha đá xay mát lạnh phủ kem tươi béo nhẹ.</p>
+                        <div class="drink-price-row">
+                            <span class="drink-price">42.000 đ</span>
+                            <span class="drink-size">Cỡ M / L</span>
+                        </div>
+                        <a href="contact.html#order-form" class="btn btn-primary-green">Chọn đặt món</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer">
+        <div class="footer-inner">
+            <div class="footer-links">
+                <div>
+                    <h3 class="footer-title">Về MEO TEA</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html#about">Câu chuyện MEO TEA</a></li>
+                        <li><a href="menu.html">Thực đơn 3 nhóm món</a></li>
+                        <li><a href="news.html">Tin tức &amp; Ưu đãi</a></li>
+                        <li><a href="contact.html">Liên hệ cửa hàng</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Nhóm Thức Uống</h3>
+                    <ul class="footer-list">
+                        <li><a href="menu.html#tra-sua">Trà sữa (4 món)</a></li>
+                        <li><a href="menu.html#ca-phe">Cà phê (4 món)</a></li>
+                        <li><a href="menu.html#sinh-to">Sinh tố (4 món)</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Kết Nối</h3>
+                    <ul class="footer-list">
+                        <li><a href="news.html#newsletter">Nhận bản tin ưu đãi</a></li>
+                        <li><a href="contact.html#map-section">Bản đồ chỉ đường</a></li>
+                        <li><a href="mailto:itsforwork.hwngtran@gmail.com">Email hỗ trợ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Đặt Hàng</h3>
+                    <ul class="footer-list">
+                        <li><a href="contact.html#order-form">Đặt món trực tuyến</a></li>
+                        <li><a href="index.html#price-table">Bảng giá tham khảo</a></li>
+                        <li><a href="tel:0939621858">Hotline: 0939 621 858</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <ul class="policy-list">
+                <li><a href="contact.html">Chính sách bảo mật</a></li>
+                <li><a href="contact.html">Điều khoản sử dụng</a></li>
+                <li><a href="contact.html">Tùy chọn Cookie</a></li>
+            </ul>
+
+            <p class="copyright">
+                &copy; 2026 <span class="highlight">MEO TEA Thốt Nốt</span>.
+                Designed &amp; developed by <span class="highlight">TO DAI HUNG - PC11863</span>. All rights reserved.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>

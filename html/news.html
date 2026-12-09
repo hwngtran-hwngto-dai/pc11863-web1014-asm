@@ -1,0 +1,212 @@
+<!--
+Họ và tên: Tô Đại Hưng
+MSSV: PC11863
+Môn học: Xây dựng trang Web - WEB1014
+MEO TEA - Trang Tin tức & Ưu đãi (HTML/CSS thuần, không JS)
+-->
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tin tức, sự kiện mùa lễ hội và ưu đãi mới nhất từ MEO TEA.">
+    <title>Tin tức - MEO TEA | Bản Tin &amp; Ưu Đãi</title>
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/news.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="header-left">
+                <div class="header-logo">
+                    <a href="index.html" aria-label="Trang chủ MEO TEA">
+                        <span class="logo-badge">
+                            <img src="../picture/logo.svg" alt="Biểu trưng MEO TEA" class="logo-img">
+                        </span>
+                    </a>
+                </div>
+
+                <nav class="nav" aria-label="Điều hướng chính">
+                    <ul class="nav_list">
+                        <li class="nav_item"><a href="index.html" class="nav_link">Trang chủ</a></li>
+                        <li class="nav_item"><a href="menu.html" class="nav_link">Menu</a></li>
+                        <li class="nav_item"><a href="news.html" class="nav_link is-active">Tin tức</a></li>
+                        <li class="nav_item"><a href="contact.html" class="nav_link">Liên hệ</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="header-actions">
+                <a href="contact.html#map-section" class="action-link">
+                    <svg class="pin-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path
+                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z" />
+                    </svg>
+                    <span>Tìm cửa hàng</span>
+                </a>
+                <a href="contact.html#order-form" class="btn btn-outline-dark">Đặt món</a>
+                <a href="menu.html" class="btn btn-dark">Xem Menu</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <div class="page-banner-inner">
+            <div class="breadcrumb"><a href="index.html">Trang chủ</a> / Tin tức</div>
+            <h1 class="page-banner-title">Tin Tức &amp; Ưu Đãi MEO TEA</h1>
+            <p class="page-banner-desc">
+                Cập nhật câu chuyện pha chế, gợi ý thưởng thức và các chương trình ưu đãi theo mùa tại cửa hàng.
+            </p>
+        </div>
+    </div>
+
+    <main class="news-main">
+        <article class="lead-article">
+            <div class="lead-media">
+                <iframe class="lead-video" src="https://www.youtube.com/embed/k8hCpLTs_As?si=NxgbcxX32nZ4_Txg"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="lead-body">
+                <span class="news-tag">Tiêu điểm</span>
+                <h2 class="lead-title">Không Gian Ấm Áp Mùa Lễ Hội Cùng Thức Uống Thủ Công MEO TEA</h2>
+                <div class="news-meta">Cập nhật: 10/12/2026 • MEO TEA Cần Thơ</div>
+                <p class="lead-excerpt">
+                    Tận hưởng những buổi trò chuyện cuối năm bên ly Trà Sữa Kem Trứng, Cà Phê Muối và khay bánh ngọt
+                    tươi mới tại 19 Lê Thị Tạo, Thốt Nốt - Cần Thơ.
+                </p>
+                <a href="menu.html" class="btn btn-primary-green">Khám phá thực đơn ngay</a>
+            </div>
+        </article>
+
+        <section aria-label="Danh sách bài viết">
+            <div class="news-grid">
+                <article class="news-card">
+                    <img src="../picture/news-1.png" alt="Cách chọn mức đường và đá cho trà sữa" class="news-card-img">
+                    <div class="news-card-body">
+                        <span class="news-tag">Trà sữa</span>
+                        <h3 class="news-card-title">Cách Chọn Mức Đường &amp; Đá Cho Trà Sữa Ngon Chuẩn</h3>
+                        <p class="news-card-desc">
+                            Gợi ý tỷ lệ ngọt và đá phù hợp cho từng dòng trà sữa để giữ trọn hương trà nền.
+                        </p>
+                        <div class="news-card-footer">
+                            <span>06/12/2026</span>
+                            <a href="menu.html#tra-sua" class="news-read-more">Xem món →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <img src="../picture/news-2.png" alt="Khám phá cà phê muối và latte việt quất"
+                        class="news-card-img">
+                    <div class="news-card-body">
+                        <span class="news-tag">Cà phê</span>
+                        <h3 class="news-card-title">Khám Phá Cà Phê Muối &amp; Latte Việt Quất Tại Quán</h3>
+                        <p class="news-card-desc">
+                            Trải nghiệm sự hòa quyện giữa vị cà phê đậm đà và các tầng hương vị mới mẻ.
+                        </p>
+                        <div class="news-card-footer">
+                            <span>03/12/2026</span>
+                            <a href="menu.html#ca-phe" class="news-read-more">Xem món →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <img src="../picture/news-3.png" alt="Sinh tố mãng cầu, dâu, bơ và đá xay matcha"
+                        class="news-card-img">
+                    <div class="news-card-body">
+                        <span class="news-tag">Sinh tố</span>
+                        <h3 class="news-card-title">Sinh Tố Mãng Cầu, Dâu, Bơ &amp; Đá Xay Matcha Mát Lạnh</h3>
+                        <p class="news-card-desc">
+                            Lựa chọn thức uống trái cây xay mịn giúp giải nhiệt và bổ sung năng lượng mỗi ngày.
+                        </p>
+                        <div class="news-card-footer">
+                            <span>01/12/2026</span>
+                            <a href="menu.html#sinh-to" class="news-read-more">Xem món →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="newsletter" class="newsletter-box" aria-labelledby="heading-newsletter">
+            <div>
+                <h2 id="heading-newsletter" class="newsletter-title">Nhận Bản Tin &amp; Ưu Đãi MEO TEA</h2>
+                <p class="newsletter-desc">
+                    Đăng ký email để cập nhật món mới và chương trình ưu đãi từ cửa hàng.
+                </p>
+            </div>
+
+            <form action="#" method="post" class="newsletter-form">
+                <label for="newsletter-email">Email:</label>
+                <input type="email" id="newsletter-email" name="email" placeholder="Nhập địa chỉ email của bạn"
+                    class="newsletter-input" required>
+                <button type="submit" class="btn btn-outline-light">Đăng ký ngay</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer">
+        <div class="footer-inner">
+            <div class="footer-links">
+                <div>
+                    <h3 class="footer-title">Về MEO TEA</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html#about">Câu chuyện MEO TEA</a></li>
+                        <li><a href="menu.html">Thực đơn 3 nhóm món</a></li>
+                        <li><a href="news.html">Tin tức &amp; Ưu đãi</a></li>
+                        <li><a href="contact.html">Liên hệ cửa hàng</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Nhóm Thức Uống</h3>
+                    <ul class="footer-list">
+                        <li><a href="menu.html#tra-sua">Trà sữa (4 món)</a></li>
+                        <li><a href="menu.html#ca-phe">Cà phê (4 món)</a></li>
+                        <li><a href="menu.html#sinh-to">Sinh tố (4 món)</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Kết Nối</h3>
+                    <ul class="footer-list">
+                        <li><a href="news.html#newsletter">Nhận bản tin ưu đãi</a></li>
+                        <li><a href="contact.html#map-section">Bản đồ chỉ đường</a></li>
+                        <li><a href="mailto:itsforwork.hwngtran@gmail.com">Email hỗ trợ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-title">Đặt Hàng</h3>
+                    <ul class="footer-list">
+                        <li><a href="contact.html#order-form">Đặt món trực tuyến</a></li>
+                        <li><a href="index.html#price-table">Bảng giá tham khảo</a></li>
+                        <li><a href="tel:0939621858">Hotline: 0939 621 858</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <ul class="policy-list">
+                <li><a href="contact.html">Chính sách bảo mật</a></li>
+                <li><a href="contact.html">Điều khoản sử dụng</a></li>
+                <li><a href="contact.html">Tùy chọn Cookie</a></li>
+            </ul>
+
+            <p class="copyright">
+                &copy; 2026 <span class="highlight">MEO TEA Thốt Nốt</span>.
+                Designed &amp; developed by <span class="highlight">TO DAI HUNG - PC11863</span>. All rights reserved.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>
