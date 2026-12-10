@@ -1,4 +1,4 @@
-# MEO TEA — Bài tập lớn môn Xây dựng trang Web (WEB1014)
+# MEO TEA — Bài tập tổng hợp môn Xây dựng trang Web (WEB1014)
 
 Website giới thiệu thương hiệu và thực đơn **MEO TEA**, xây dựng bằng **HTML5** và **CSS thuần** (Flexbox, CSS Grid, CSS Variables, `rem`, Media Queries), tối ưu hiển thị trên cả máy tính, máy tính bảng và điện thoại di động.
 
