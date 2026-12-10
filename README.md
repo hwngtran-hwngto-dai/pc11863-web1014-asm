@@ -22,9 +22,10 @@ Website giới thiệu thương hiệu và thực đơn **MEO TEA**, xây dựng
 
 ## Cấu trúc thư mục dự án
 
-`pc11863-web1014-asm/
+```text
+pc11863-web1014-asm/
 ├── css/            # Các tệp định dạng giao diện (common.css và CSS riêng từng trang)
 ├── html/           # Các trang giao diện (index.html, menu.html, news.html, contact.html)
 ├── picture/        # Hình ảnh, logo và tư liệu đồ họa của website
 ├── vercel.json     # Cấu hình triển khai dự án trên Vercel
-└── README.md       # Tài liệu giới thiệu và hướng dẫn xem dự án`
+└── README.md       # Tài liệu giới thiệu và hướng dẫn xem dự án
