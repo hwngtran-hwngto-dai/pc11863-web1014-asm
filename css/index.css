@@ -50,16 +50,12 @@ MEO TEA - Trang chủ (HTML/CSS thuần)
 
 .block-media {
     width: 100%;
-    height: 100%;
-    min-height: 36rem;
     overflow: hidden;
 }
 
 .block-img {
     width: 100%;
-    height: 100%;
-    min-height: 36rem;
-    object-fit: cover;
+    height: auto;
 }
 
 .block-content {
@@ -131,57 +127,160 @@ MEO TEA - Trang chủ (HTML/CSS thuần)
     font-size: 1.45rem;
 }
 
-/* Bảng giá có cuộn ngang an toàn trên mobile */
-.section-table {
+/* Best Seller có hình ảnh */
+.section-bestseller {
     padding: 3.2rem 0 1.6rem;
 }
 
-.table-responsive {
-    width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    border: 1px solid var(--color-border);
-    border-radius: 10px;
-    background-color: var(--color-white);
-}
-
-.menu-table {
-    width: 100%;
-    min-width: 56rem;
-    border-collapse: collapse;
-    text-align: left;
-    font-size: 1.45rem;
-}
-
-.menu-table caption {
-    caption-side: top;
-    text-align: left;
-    font-size: 1.35rem;
+.bestseller-intro {
+    max-width: 72rem;
+    margin: -1rem 0 2.4rem 0;
+    font-size: 1.55rem;
     color: var(--color-text-muted);
-    padding: 1.2rem 1.6rem;
-    border-bottom: 1px solid var(--color-border);
+}
+
+.bestseller-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.4rem;
+}
+
+.bestseller-card {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    overflow: hidden;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    min-width: 0;
+    transition: var(--transition-base);
+}
+
+.bestseller-card:hover {
+    transform: translateY(-6px);
+    border: 1px solid var(--color-green-primary);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.bestseller-media {
+    position: relative;
+    overflow: hidden;
     background-color: var(--color-beige-light);
 }
 
-.menu-table th,
-.menu-table td {
-    padding: 1.2rem 1.6rem;
-    border-bottom: 1px solid var(--color-border);
+.bestseller-img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.45s ease;
 }
 
-.menu-table thead th {
+.bestseller-card:hover .bestseller-img {
+    transform: scale(1.08);
+}
+
+.bestseller-rank {
+    position: absolute;
+    top: 1.2rem;
+    left: 1.2rem;
+    z-index: 1;
+    width: 4.6rem;
+    height: 4.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 3px solid var(--color-white);
     background-color: var(--color-green-dark);
     color: var(--color-white);
+    font-size: 1.6rem;
+    font-weight: 800;
+}
+
+.bestseller-rank.rank-top {
+    background-color: var(--color-red-tray);
+}
+
+.bestseller-badge {
+    position: absolute;
+    top: 1.6rem;
+    right: 0;
+    z-index: 1;
+    background-color: var(--color-red-tray);
+    color: var(--color-white);
+    font-size: 1.15rem;
     font-weight: 700;
-    white-space: nowrap;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 0.5rem 1.2rem 0.5rem 1.4rem;
+    border-radius: 50px 0 0 50px;
 }
 
-.menu-table tbody tr:nth-child(even) {
-    background-color: rgba(244, 242, 237, 0.55);
+.bestseller-group {
+    position: absolute;
+    left: 1.2rem;
+    bottom: 1.2rem;
+    z-index: 1;
+    background-color: rgba(30, 57, 50, 0.85);
+    color: var(--color-white);
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.4rem 1.1rem;
+    border-radius: 50px;
 }
 
-.menu-table tbody tr:hover {
-    background-color: rgba(38, 87, 59, 0.08);
+/* Lưới 4 hàng: tên - mô tả (giãn) - giá - nút */
+.bestseller-body {
+    padding: 2rem;
+    display: grid;
+    grid-template-rows: auto 1fr auto auto;
+}
+
+.bestseller-name {
+    margin: 0 0 0.6rem 0;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--color-green-dark);
+}
+
+.bestseller-desc {
+    margin: 0 0 1.6rem 0;
+    font-size: 1.4rem;
+    color: var(--color-text-muted);
+}
+
+.bestseller-price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--color-border);
+    padding-top: 1.2rem;
+    margin-bottom: 1.4rem;
+}
+
+.bestseller-price {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--color-green-primary);
+}
+
+.bestseller-size {
+    font-size: 1.3rem;
+    color: var(--color-text-muted);
+}
+
+.bestseller-more {
+    margin-top: 2.8rem;
+    text-align: center;
+}
+
+@media screen and (max-width: 1100px) {
+    .bestseller-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 @media screen and (max-width: 900px) {
@@ -211,11 +310,6 @@ MEO TEA - Trang chủ (HTML/CSS thuần)
         text-align: center;
     }
 
-    .block-media,
-    .block-img {
-        min-height: 24rem;
-    }
-
     .block-title {
         font-size: 2.2rem;
     }
@@ -224,24 +318,12 @@ MEO TEA - Trang chủ (HTML/CSS thuần)
         padding: 1.8rem;
     }
 
-    .menu-table {
-        min-width: 52rem;
-        font-size: 1.35rem;
+    .bestseller-grid {
+        grid-template-columns: 1fr;
     }
 
-    .menu-table caption {
-        white-space: normal;
-        font-size: 1.25rem;
-        padding: 1rem 1.2rem;
-    }
-
-    .menu-table th,
-    .menu-table td {
-        padding: 1rem 1.1rem;
-    }
-
-    .menu-table td:nth-child(3),
-    .menu-table th:nth-child(3) {
-        white-space: nowrap;
+    .bestseller-card .btn,
+    .bestseller-more .btn {
+        width: 100%;
     }
 }

@@ -10,8 +10,10 @@ MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần, không JS)
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Liên hệ, đặt món và bản đồ cửa hàng MEO TEA tại Thốt Nốt, Cần Thơ.">
-    <title>Liên hệ - MEO TEA | Đặt Món &amp; Bản Đồ</title>
+    <meta name="description" content="Liên hệ, gửi phản hồi ý kiến và xem bản đồ cửa hàng MEO TEA tại Thốt Nốt, Cần Thơ.">
+    <title>Liên hệ - MEO TEA | Góp Ý &amp; Bản Đồ</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap">
     <link rel="stylesheet" href="../css/common.css">
     <link rel="stylesheet" href="../css/contact.css">
 </head>
@@ -21,14 +23,14 @@ MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần, không JS)
         <div class="header-inner">
             <div class="header-left">
                 <div class="header-logo">
-                    <a href="index.html" aria-label="Trang chủ MEO TEA">
+                    <a href="index.html">
                         <span class="logo-badge">
                             <img src="../picture/logo.svg" alt="Biểu trưng MEO TEA" class="logo-img">
                         </span>
                     </a>
                 </div>
 
-                <nav class="nav" aria-label="Điều hướng chính">
+                <nav class="nav">
                     <ul class="nav_list">
                         <li class="nav_item"><a href="index.html" class="nav_link">Trang chủ</a></li>
                         <li class="nav_item"><a href="menu.html" class="nav_link">Menu</a></li>
@@ -40,13 +42,10 @@ MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần, không JS)
 
             <div class="header-actions">
                 <a href="#map-section" class="action-link">
-                    <svg class="pin-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path
-                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z" />
-                    </svg>
+                    <span class="pin-icon">📍</span>
                     <span>Tìm cửa hàng</span>
                 </a>
-                <a href="#order-form" class="btn btn-outline-dark">Đặt món</a>
+                <a href="#feedback-form" class="btn btn-outline-dark">Góp ý</a>
                 <a href="menu.html" class="btn btn-dark">Xem Menu</a>
             </div>
         </div>
@@ -55,19 +54,19 @@ MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần, không JS)
     <div class="page-banner">
         <div class="page-banner-inner">
             <div class="breadcrumb"><a href="index.html">Trang chủ</a> / Liên hệ</div>
-            <h1 class="page-banner-title">Liên Hệ &amp; Đặt Món MEO TEA</h1>
+            <h1 class="page-banner-title">Liên Hệ &amp; Góp Ý MEO TEA</h1>
             <p class="page-banner-desc">
-                Gửi thông tin đặt món nhanh, góp ý dịch vụ hoặc xem vị trí cửa hàng trên bản đồ.
+                Chia sẻ cảm nhận về thức uống, dịch vụ và không gian, hoặc xem vị trí cửa hàng trên bản đồ.
             </p>
         </div>
     </div>
 
     <main class="contact-main">
-        <section class="contact-grid" aria-label="Thông tin liên hệ và biểu mẫu">
+        <section class="contact-grid">
             <div class="contact-info-card">
                 <h2 class="contact-info-title">Thông Tin Cửa Hàng</h2>
                 <p class="contact-info-lead">
-                    MEO TEA luôn sẵn sàng hỗ trợ đặt thức uống, tư vấn hương vị và tiếp nhận phản hồi từ khách hàng.
+                    MEO TEA luôn trân trọng mọi ý kiến của khách hàng. Mỗi góp ý đều được đọc và ghi nhận để chúng tôi phục vụ bạn tốt hơn.
                 </p>
 
                 <ul class="info-list">
@@ -91,11 +90,15 @@ MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần, không JS)
                 </ul>
             </div>
 
-            <div id="order-form" class="contact-form-card">
-                <h2 class="section-heading">Biểu Mẫu Đặt Món &amp; Liên Hệ</h2>
+            <div id="feedback-form" class="contact-form-card">
+                <h2 class="section-heading">Phản Hồi Ý Kiến Khách Hàng</h2>
+                <p class="form-intro">
+                    Hãy cho MEO TEA biết trải nghiệm của bạn. Các mục có dấu * là bắt buộc.
+                </p>
+
                 <form action="#" method="post">
-                    <fieldset class="form-field" style="border: 0; padding: 0; margin: 0;">
-                        <legend class="form-label">Thông tin người đặt</legend>
+                    <fieldset class="form-fieldset">
+                        <legend class="form-label">Thông tin của bạn</legend>
                         <div class="form-row-2">
                             <div class="form-field">
                                 <label for="fullname" class="form-label">Họ và tên *</label>
@@ -103,70 +106,141 @@ MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần, không JS)
                                     class="form-control" required>
                             </div>
                             <div class="form-field">
-                                <label for="phone" class="form-label">Số điện thoại *</label>
-                                <input type="tel" id="phone" name="phone" placeholder="Ví dụ: 0912345678"
-                                    pattern="0[0-9]{9}" title="Số điện thoại gồm 10 chữ số, bắt đầu bằng số 0"
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" id="email" name="email" placeholder="Ví dụ: an@gmail.com"
                                     class="form-control" required>
                             </div>
                         </div>
 
                         <div class="form-row-2">
                             <div class="form-field">
-                                <label for="drink" class="form-label">Chọn món *</label>
-                                <select id="drink" name="drink" class="form-control" required>
-                                    <option value="">-- Chọn thức uống --</option>
-                                    <optgroup label="Trà sữa">
-                                        <option value="ts-truyen-thong">Trà Sữa Truyền Thống</option>
-                                        <option value="ts-matcha">Trà Sữa Matcha</option>
-                                        <option value="ts-khoai-mon">Trà Sữa Khoai Môn</option>
-                                        <option value="ts-kem-trung">Trà Sữa Kem Trứng</option>
-                                    </optgroup>
-                                    <optgroup label="Cà phê">
-                                        <option value="cf-muoi">Cà Phê Muối</option>
-                                        <option value="cf-bac-xiu">Cà Phê Bạc Xỉu</option>
-                                        <option value="cf-caramel-muoi">Cà Phê Sữa Tươi Caramel Muối</option>
-                                        <option value="cf-latte-viet-quat">Cà Phê Latte Việt Quất</option>
-                                    </optgroup>
-                                    <optgroup label="Sinh tố">
-                                        <option value="st-mang-cau">Sinh Tố Mãng Cầu</option>
-                                        <option value="st-dau">Sinh Tố Dâu</option>
-                                        <option value="st-bo">Sinh Tố Bơ</option>
-                                        <option value="st-da-xay-matcha">Đá Xay Matcha</option>
-                                    </optgroup>
+                                <label for="phone" class="form-label">Số điện thoại</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Ví dụ: 0912345678"
+                                    pattern="0[0-9]{9}" title="Số điện thoại gồm 10 chữ số, bắt đầu bằng số 0"
+                                    class="form-control">
+                            </div>
+                            <div class="form-field">
+                                <label for="visit-date" class="form-label">Ngày ghé quán</label>
+                                <input type="date" id="visit-date" name="visit_date" class="form-control">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-fieldset form-fieldset-divider">
+                        <legend class="form-label">Đánh giá trải nghiệm</legend>
+
+                        <div class="form-field">
+                            <span class="form-label">Mức độ hài lòng chung *</span>
+                            <div class="radio-group">
+                                <label for="star-1">
+                                    <input type="radio" id="star-1" name="rating" value="1" required> 1 ★ Rất tệ
+                                </label>
+                                <label for="star-2">
+                                    <input type="radio" id="star-2" name="rating" value="2"> 2 ★ Chưa tốt
+                                </label>
+                                <label for="star-3">
+                                    <input type="radio" id="star-3" name="rating" value="3"> 3 ★ Bình thường
+                                </label>
+                                <label for="star-4">
+                                    <input type="radio" id="star-4" name="rating" value="4"> 4 ★ Hài lòng
+                                </label>
+                                <label for="star-5">
+                                    <input type="radio" id="star-5" name="rating" value="5"> 5 ★ Tuyệt vời
+                                </label>
+                            </div>
+                            <p class="form-hint">Chọn từ 1 sao (rất tệ) đến 5 sao (tuyệt vời).</p>
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-field">
+                                <label for="topic" class="form-label">Chủ đề góp ý *</label>
+                                <select id="topic" name="topic" class="form-control" required>
+                                    <option value="">-- Chọn chủ đề --</option>
+                                    <option value="do-uong">Chất lượng đồ uống</option>
+                                    <option value="phuc-vu">Thái độ phục vụ</option>
+                                    <option value="khong-gian">Không gian cửa hàng</option>
+                                    <option value="gia-ca">Giá cả &amp; khuyến mãi</option>
+                                    <option value="khac">Ý kiến khác</option>
                                 </select>
                             </div>
                             <div class="form-field">
-                                <span class="form-label">Kích cỡ</span>
-                                <div class="radio-group">
-                                    <label for="size-m">
-                                        <input type="radio" id="size-m" name="size" value="M" checked> Cỡ M
-                                    </label>
-                                    <label for="size-l">
-                                        <input type="radio" id="size-l" name="size" value="L"> Cỡ L
-                                    </label>
-                                </div>
+                                <label for="drink" class="form-label">Món bạn đã dùng</label>
+                                <select id="drink" name="drink" class="form-control">
+                                    <option value="">-- Chọn thức uống --</option>
+                                    <option value="ts-truyen-thong">Trà Sữa Truyền Thống</option>
+                                    <option value="ts-matcha">Trà Sữa Matcha</option>
+                                    <option value="ts-khoai-mon">Trà Sữa Khoai Môn</option>
+                                    <option value="ts-kem-trung">Trà Sữa Kem Trứng</option>
+                                    <option value="cf-muoi">Cà Phê Muối</option>
+                                    <option value="cf-bac-xiu">Cà Phê Bạc Xỉu</option>
+                                    <option value="cf-caramel-muoi">Cà Phê Sữa Tươi Caramel Muối</option>
+                                    <option value="cf-latte-viet-quat">Cà Phê Latte Việt Quất</option>
+                                    <option value="st-mang-cau">Sinh Tố Mãng Cầu</option>
+                                    <option value="st-dau">Sinh Tố Dâu</option>
+                                    <option value="st-bo">Sinh Tố Bơ</option>
+                                    <option value="st-da-xay-matcha">Đá Xay Matcha</option>
+                                </select>
                             </div>
                         </div>
 
                         <div class="form-field">
-                            <label for="note" class="form-label">Ghi chú (Độ ngọt, lượng đá, địa chỉ)</label>
-                            <textarea id="note" name="note" rows="4"
-                                placeholder="Ví dụ: 50% đường, ít đá, giao tại phường Thốt Nốt..."
-                                class="form-control"></textarea>
+                            <span class="form-label">Bạn hài lòng với điều gì? (chọn nhiều)</span>
+                            <div class="radio-group">
+                                <label for="like-huong-vi">
+                                    <input type="checkbox" id="like-huong-vi" name="likes" value="huong-vi"> Hương vị đồ uống
+                                </label>
+                                <label for="like-phuc-vu">
+                                    <input type="checkbox" id="like-phuc-vu" name="likes" value="phuc-vu"> Thái độ phục vụ
+                                </label>
+                                <label for="like-khong-gian">
+                                    <input type="checkbox" id="like-khong-gian" name="likes" value="khong-gian"> Không gian quán
+                                </label>
+                                <label for="like-gia-ca">
+                                    <input type="checkbox" id="like-gia-ca" name="likes" value="gia-ca"> Giá cả hợp lý
+                                </label>
+                                <label for="like-toc-do">
+                                    <input type="checkbox" id="like-toc-do" name="likes" value="toc-do"> Tốc độ pha chế
+                                </label>
+                            </div>
                         </div>
 
-                        <label for="agree-policy" class="checkbox-row">
-                            <input type="checkbox" id="agree-policy" name="agree_policy" required>
-                            <span>Tôi xác nhận thông tin liên hệ để MEO TEA phản hồi đơn đặt hàng.</span>
+                        <div class="form-field">
+                            <span class="form-label">Bạn có muốn giới thiệu MEO TEA cho bạn bè?</span>
+                            <div class="radio-group">
+                                <label for="rec-yes">
+                                    <input type="radio" id="rec-yes" name="recommend" value="co" checked> Chắc chắn có
+                                </label>
+                                <label for="rec-maybe">
+                                    <input type="radio" id="rec-maybe" name="recommend" value="co-the"> Có thể
+                                </label>
+                                <label for="rec-no">
+                                    <input type="radio" id="rec-no" name="recommend" value="khong"> Chưa
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="message" class="form-label">Nội dung góp ý *</label>
+                            <textarea id="message" name="message" rows="5" minlength="10" maxlength="1000"
+                                placeholder="Chia sẻ cảm nhận của bạn về hương vị, cách phục vụ hoặc điều MEO TEA nên cải thiện..."
+                                class="form-control" required></textarea>
+                        </div>
+
+                        <label for="agree-contact" class="checkbox-row">
+                            <input type="checkbox" id="agree-contact" name="agree_contact">
+                            <span>Tôi đồng ý để MEO TEA liên hệ lại qua email hoặc số điện thoại đã cung cấp.</span>
                         </label>
 
-                        <button type="submit" class="btn btn-primary-green submit-full">Gửi yêu cầu đặt món</button>
+                        <div class="form-actions">
+                            <button type="reset" class="btn btn-outline-green">Nhập lại</button>
+                            <button type="submit" class="btn btn-primary-green">Gửi phản hồi</button>
+                        </div>
                     </fieldset>
                 </form>
             </div>
         </section>
 
-        <section id="map-section" aria-labelledby="heading-map">
+        <section id="map-section">
             <h2 id="heading-map" class="section-heading">Bản Đồ Cửa Hàng MEO TEA</h2>
             <div class="map-box">
                 <iframe class="map-iframe"
@@ -209,10 +283,10 @@ MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần, không JS)
                 </div>
 
                 <div>
-                    <h3 class="footer-title">Đặt Hàng</h3>
+                    <h3 class="footer-title">Hỗ Trợ Khách Hàng</h3>
                     <ul class="footer-list">
-                        <li><a href="#order-form">Đặt món trực tuyến</a></li>
-                        <li><a href="index.html#price-table">Bảng giá tham khảo</a></li>
+                        <li><a href="#feedback-form">Gửi phản hồi ý kiến</a></li>
+                        <li><a href="index.html#best-seller">Món Best Seller</a></li>
                         <li><a href="tel:0939621858">Hotline: 0939 621 858</a></li>
                     </ul>
                 </div>

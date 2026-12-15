@@ -12,6 +12,8 @@ MEO TEA - Trang Tin tức & Ưu đãi (HTML/CSS thuần, không JS)
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Tin tức, sự kiện mùa lễ hội và ưu đãi mới nhất từ MEO TEA.">
     <title>Tin tức - MEO TEA | Bản Tin &amp; Ưu Đãi</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap">
     <link rel="stylesheet" href="../css/common.css">
     <link rel="stylesheet" href="../css/news.css">
 </head>
@@ -21,14 +23,14 @@ MEO TEA - Trang Tin tức & Ưu đãi (HTML/CSS thuần, không JS)
         <div class="header-inner">
             <div class="header-left">
                 <div class="header-logo">
-                    <a href="index.html" aria-label="Trang chủ MEO TEA">
+                    <a href="index.html">
                         <span class="logo-badge">
                             <img src="../picture/logo.svg" alt="Biểu trưng MEO TEA" class="logo-img">
                         </span>
                     </a>
                 </div>
 
-                <nav class="nav" aria-label="Điều hướng chính">
+                <nav class="nav">
                     <ul class="nav_list">
                         <li class="nav_item"><a href="index.html" class="nav_link">Trang chủ</a></li>
                         <li class="nav_item"><a href="menu.html" class="nav_link">Menu</a></li>
@@ -40,13 +42,10 @@ MEO TEA - Trang Tin tức & Ưu đãi (HTML/CSS thuần, không JS)
 
             <div class="header-actions">
                 <a href="contact.html#map-section" class="action-link">
-                    <svg class="pin-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path
-                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z" />
-                    </svg>
+                    <span class="pin-icon">📍</span>
                     <span>Tìm cửa hàng</span>
                 </a>
-                <a href="contact.html#order-form" class="btn btn-outline-dark">Đặt món</a>
+                <a href="contact.html#feedback-form" class="btn btn-outline-dark">Góp ý</a>
                 <a href="menu.html" class="btn btn-dark">Xem Menu</a>
             </div>
         </div>
@@ -84,8 +83,53 @@ MEO TEA - Trang Tin tức & Ưu đãi (HTML/CSS thuần, không JS)
             </div>
         </article>
 
-        <section aria-label="Danh sách bài viết">
+        <section>
             <div class="news-grid">
+                <article class="news-card">
+                    <img src="../picture/ts-kem-trung.png" alt="Ly trà sữa kem trứng MEO TEA" class="news-card-img">
+                    <div class="news-card-body">
+                        <span class="news-tag">Hậu trường</span>
+                        <h3 class="news-card-title">Bí Quyết Làm Nên Lớp Kem Trứng Béo Mịn</h3>
+                        <p class="news-card-desc">
+                            Hé lộ ba bước đánh kem trứng giúp ly trà sữa luôn sánh mịn mà không bị tanh.
+                        </p>
+                        <div class="news-card-footer">
+                            <span>09/12/2026</span>
+                            <a href="#bai-viet-kem-trung" class="news-read-more">Đọc bài →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <img src="../picture/st-bo.png" alt="Ly sinh tố bơ MEO TEA" class="news-card-img">
+                    <div class="news-card-body">
+                        <span class="news-tag">Mẹo hay</span>
+                        <h3 class="news-card-title">Chọn Bơ Sáp Thế Nào Cho Ly Sinh Tố Chuẩn Vị?</h3>
+                        <p class="news-card-desc">
+                            Cách nhận biết bơ chín tới, dẻo và béo để ly sinh tố sánh mịn, không đắng.
+                        </p>
+                        <div class="news-card-footer">
+                            <span>08/12/2026</span>
+                            <a href="#bai-viet-sinh-to-bo" class="news-read-more">Đọc bài →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <img src="../picture/news-hero.png" alt="Không gian cửa hàng MEO TEA" class="news-card-img">
+                    <div class="news-card-body">
+                        <span class="news-tag">Cửa hàng</span>
+                        <h3 class="news-card-title">Mỗi Góp Ý Của Bạn Đi Đâu Sau Khi Gửi?</h3>
+                        <p class="news-card-desc">
+                            Hành trình của một phản hồi từ biểu mẫu góp ý đến những thay đổi thật tại quán.
+                        </p>
+                        <div class="news-card-footer">
+                            <span>07/12/2026</span>
+                            <a href="#bai-viet-gop-y" class="news-read-more">Đọc bài →</a>
+                        </div>
+                    </div>
+                </article>
+
                 <article class="news-card">
                     <img src="../picture/news-1.png" alt="Cách chọn mức đường và đá cho trà sữa" class="news-card-img">
                     <div class="news-card-body">
@@ -135,7 +179,102 @@ MEO TEA - Trang Tin tức & Ưu đãi (HTML/CSS thuần, không JS)
             </div>
         </section>
 
-        <section id="newsletter" class="newsletter-box" aria-labelledby="heading-newsletter">
+        <section id="bai-viet" class="posts-section">
+            <h2 id="heading-posts" class="section-heading">Góc Chia Sẻ MEO TEA</h2>
+
+            <article id="bai-viet-kem-trung" class="post">
+                <div class="post-figure">
+                    <img src="../picture/ts-kem-trung.png" alt="Lớp kem trứng vàng óng trên ly trà sữa"
+                        class="post-img">
+                    <p class="post-caption">Trà Sữa Kem Trứng - món Best Seller #1 của MEO TEA.</p>
+                </div>
+                <div class="post-content">
+                    <span class="news-tag">Hậu trường</span>
+                    <h3 class="post-title">Bí Quyết Làm Nên Lớp Kem Trứng Béo Mịn</h3>
+                    <div class="news-meta">09/12/2026 • Đội ngũ pha chế MEO TEA • 3 phút đọc</div>
+                    <p>
+                        Trà Sữa Kem Trứng luôn đứng đầu danh sách món được gọi nhiều nhất tại MEO TEA. Điều làm nên
+                        sự khác biệt nằm ở lớp kem trứng vàng óng, sánh mịn và thơm nhẹ phủ trên nền trà sữa đậm vị.
+                    </p>
+                    <p>Để có lớp kem như ý, đội ngũ pha chế tuân thủ ba bước:</p>
+                    <ul class="post-list">
+                        <li><strong>Chọn trứng tươi trong ngày</strong>, chỉ dùng lòng đỏ để kem có màu đẹp và vị béo.</li>
+                        <li><strong>Đánh bông cách thủy</strong> ở nhiệt độ vừa phải giúp khử mùi tanh hoàn toàn.</li>
+                        <li><strong>Kết hợp kem sữa và chút muối</strong> để cân bằng vị ngọt, không gây ngấy.</li>
+                    </ul>
+                    <p class="post-quote">
+                        "Mẹo thưởng thức: uống một ngụm kem trước, sau đó mới khuấy đều để cảm nhận trọn hai tầng
+                        hương vị."
+                    </p>
+                    <div class="post-actions">
+                        <a href="menu.html#tra-sua" class="btn btn-primary-green">Xem nhóm Trà sữa</a>
+                        <a href="#bai-viet" class="btn btn-outline-green">Về đầu mục</a>
+                    </div>
+                </div>
+            </article>
+
+            <article id="bai-viet-sinh-to-bo" class="post post-reverse">
+                <div class="post-figure">
+                    <img src="../picture/st-bo.png" alt="Ly sinh tố bơ sánh mịn" class="post-img">
+                    <p class="post-caption">Sinh Tố Bơ dùng bơ sáp chín tới, xay cùng sữa đặc.</p>
+                </div>
+                <div class="post-content">
+                    <span class="news-tag">Mẹo hay</span>
+                    <h3 class="post-title">Chọn Bơ Sáp Thế Nào Cho Ly Sinh Tố Chuẩn Vị?</h3>
+                    <div class="news-meta">08/12/2026 • Góc mẹo hay • 3 phút đọc</div>
+                    <p>
+                        Một ly sinh tố bơ ngon phải sánh, béo và không có vị đắng. Muốn vậy, khâu chọn bơ quan trọng
+                        hơn cả công thức. Dưới đây là những dấu hiệu MEO TEA dùng khi chọn bơ mỗi sáng:
+                    </p>
+                    <ul class="post-list">
+                        <li><strong>Vỏ</strong> chuyển từ xanh sáng sang xanh sẫm, hơi bóng.</li>
+                        <li><strong>Cầm chắc tay</strong>, ấn nhẹ thấy hơi lún nhưng không mềm nhũn.</li>
+                        <li><strong>Cuống</strong> dễ tách, phần bên dưới có màu xanh vàng là bơ chín tới.</li>
+                        <li><strong>Lắc nhẹ</strong> không nghe tiếng hạt kêu, chứng tỏ thịt bơ dày và dẻo.</li>
+                    </ul>
+                    <p>
+                        Khi xay, nên cho đá và sữa vào trước, bơ sau cùng để máy xay đều và giữ được màu xanh tự
+                        nhiên của thịt bơ.
+                    </p>
+                    <div class="post-actions">
+                        <a href="menu.html#sinh-to" class="btn btn-primary-green">Xem nhóm Sinh tố</a>
+                        <a href="#bai-viet" class="btn btn-outline-green">Về đầu mục</a>
+                    </div>
+                </div>
+            </article>
+
+            <article id="bai-viet-gop-y" class="post">
+                <div class="post-figure">
+                    <img src="../picture/news-hero.png" alt="Không gian cửa hàng MEO TEA" class="post-img">
+                    <p class="post-caption">Mọi góp ý đều được cửa hàng đọc và ghi nhận.</p>
+                </div>
+                <div class="post-content">
+                    <span class="news-tag">Cửa hàng</span>
+                    <h3 class="post-title">Mỗi Góp Ý Của Bạn Đi Đâu Sau Khi Gửi?</h3>
+                    <div class="news-meta">07/12/2026 • MEO TEA Cần Thơ • 2 phút đọc</div>
+                    <p>
+                        MEO TEA vừa ra mắt biểu mẫu <strong>Phản hồi ý kiến khách hàng</strong> tại trang Liên hệ.
+                        Bạn có thể chấm điểm từ 1 đến 5 sao, chọn điều mình hài lòng và để lại lời nhắn cho quán.
+                    </p>
+                    <p>Sau khi bạn bấm gửi, phản hồi sẽ đi qua ba chặng:</p>
+                    <ul class="post-list">
+                        <li>Quản lý cửa hàng đọc và phân loại theo chủ đề: đồ uống, phục vụ, không gian.</li>
+                        <li>Các góp ý được thảo luận trong buổi họp đội ngũ cuối tuần.</li>
+                        <li>MEO TEA liên hệ lại với bạn nếu bạn đồng ý để lại thông tin.</li>
+                    </ul>
+                    <p>
+                        Chính nhờ những góp ý như vậy mà quán đã bổ sung tùy chọn mức đường 30% và thêm chỗ ngồi
+                        ngoài trời vào buổi tối.
+                    </p>
+                    <div class="post-actions">
+                        <a href="contact.html#feedback-form" class="btn btn-primary-green">Gửi góp ý ngay</a>
+                        <a href="#bai-viet" class="btn btn-outline-green">Về đầu mục</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="newsletter" class="newsletter-box">
             <div>
                 <h2 id="heading-newsletter" class="newsletter-title">Nhận Bản Tin &amp; Ưu Đãi MEO TEA</h2>
                 <p class="newsletter-desc">
@@ -184,10 +323,10 @@ MEO TEA - Trang Tin tức & Ưu đãi (HTML/CSS thuần, không JS)
                 </div>
 
                 <div>
-                    <h3 class="footer-title">Đặt Hàng</h3>
+                    <h3 class="footer-title">Hỗ Trợ Khách Hàng</h3>
                     <ul class="footer-list">
-                        <li><a href="contact.html#order-form">Đặt món trực tuyến</a></li>
-                        <li><a href="index.html#price-table">Bảng giá tham khảo</a></li>
+                        <li><a href="contact.html#feedback-form">Gửi phản hồi ý kiến</a></li>
+                        <li><a href="index.html#best-seller">Món Best Seller</a></li>
                         <li><a href="tel:0939621858">Hotline: 0939 621 858</a></li>
                     </ul>
                 </div>

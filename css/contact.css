@@ -31,7 +31,7 @@ MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần)
 .contact-info-card {
     background-color: var(--color-green-dark);
     color: var(--color-white);
-    border-color: var(--color-green-dark);
+    border: 1px solid var(--color-green-dark);
 }
 
 .contact-info-title {
@@ -50,15 +50,12 @@ MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần)
     list-style: none;
     margin: 0;
     padding: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .info-list li {
     padding: 1.4rem 0;
     border-top: 1px solid rgba(255, 255, 255, 0.16);
-}
-
-.info-list li:last-child {
-    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .info-item-label {
@@ -75,7 +72,6 @@ MEO TEA - Trang Liên hệ & Bản đồ (HTML/CSS thuần)
     font-size: 1.5rem;
     font-weight: 600;
     text-decoration: none;
-    overflow-wrap: anywhere;
 }
 
 a.info-item-value:hover {
@@ -115,7 +111,7 @@ a.info-item-value:hover {
 
 .form-control:focus {
     outline: none;
-    border-color: var(--color-green-primary);
+    border: 1.5px solid var(--color-green-primary);
     box-shadow: 0 0 0 3px rgba(38, 87, 59, 0.14);
 }
 
@@ -147,11 +143,54 @@ a.info-item-value:hover {
 
 .checkbox-row input {
     margin-top: 0.35rem;
-    flex-shrink: 0;
 }
 
 .submit-full {
     width: 100%;
+    min-height: 4.6rem;
+}
+
+/* ===== Form phản hồi ý kiến khách hàng ===== */
+.form-fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0 0 0.8rem 0;
+    min-width: 0;
+}
+
+.form-fieldset-divider {
+    border-top: 1px dashed var(--color-border);
+    padding-top: 2rem;
+}
+
+.form-fieldset legend {
+    font-size: 1.55rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-green-primary);
+    margin-bottom: 1.4rem;
+    padding: 0;
+}
+
+.form-intro {
+    margin: -1rem 0 2.4rem 0;
+    font-size: 1.45rem;
+    color: var(--color-text-muted);
+}
+
+.form-hint {
+    margin: 0.6rem 0 0 0;
+    font-size: 1.25rem;
+    color: var(--color-text-muted);
+}
+
+.form-actions {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 1.2rem;
+}
+
+.form-actions .btn {
     min-height: 4.6rem;
 }
 
@@ -187,6 +226,14 @@ a.info-item-value:hover {
 
     .form-row-2 {
         grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions .btn-primary-green {
+        order: -1;
     }
 
     .map-iframe {
